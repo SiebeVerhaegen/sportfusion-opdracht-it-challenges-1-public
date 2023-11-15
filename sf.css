@@ -1,5 +1,12 @@
 /* CSS Document */
 
+:root {
+    --bg-color-1: #0077b6;
+    --bg-color-2: #07394F;
+    --bg-color-3: #03045e;
+    --font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+
 body {
     font: Verdana, Arial, Helvetica, sans-serif;
     font-size: 14px;
@@ -204,7 +211,6 @@ footer {
 }
 
 header {
-    padding: 20px;
     background-color: #FFF;
     color: #FFFFFF;
     text-align: center;
@@ -214,8 +220,23 @@ header {
     border-bottom: 2px solid #07394F;
 }
 
+.ms-sm-1 {
+    margin-left: 10px;
+}
 
-/* Navigatie */
+.me-sm-1 {
+    margin-right: 10px;
+}
+
+.nav-link {
+    background-color: var(--bg-color-2) !important;
+    color: white !important;
+    font-size: 14px !important;
+}
+
+.active {
+    background-color: var(--bg-color-1) !important;
+}
 
 .navcontainer {
     width: 200px;
