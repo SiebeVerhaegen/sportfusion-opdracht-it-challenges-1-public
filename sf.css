@@ -1,9 +1,9 @@
 /* CSS Document */
 
 :root {
-    --bg-color-1: #0077b6;
-    --bg-color-2: #07394F;
-    --bg-color-3: #03045e;
+    --color-1: #0077b6;
+    --color-2: #07394F;
+    --color-3: #03045e;
     --font-family: Verdana, Arial, Helvetica, sans-serif;
 }
 
@@ -188,6 +188,54 @@ a:hover {
     text-decoration: none;
 }
 
+/* Knoppen */
+.btn-primary {
+    --bs-btn-bg: var(--color-2) !important;
+    color: white !important;
+    --bs-btn-border-color: var(--color-2) !important;
+    --bs-btn-hover-bg: var(--color-1) !important;
+    --bs-btn-hover-border-color: var(--color-1) !important;
+    --bs-btn-active-bg: var(--color-1) !important;
+    --bs-btn-active-border-color: var(--color-1) !important;
+}
+
+.btn-primary:hover {
+    text-decoration: none !important;
+}
+
+/* Kaarten */
+.card {
+    font-family: var(--font-family) !important;
+}
+
+.card-zwemlessen {
+    color: var(--color-2) !important;
+    border-color: var(--color-2) !important;
+    border-width: 2px !important;
+}
+
+.card-sportkampen {
+    color: var(--color-3) !important;
+    border-color: var(--color-3) !important;
+    border-width: 2px !important;
+}
+
+.card-voetbalkampen {
+    color: var(--color-1) !important;
+    border-color: var(--color-1) !important;
+    border-width: 2px !important;
+    padding: 0px !important;
+}
+
+.card-wrapper {
+    padding: 50px;
+}
+
+.card-image {
+    border-top-right-radius: 4px;
+    border-top-left-radius: 4px;
+    margin: 0px;
+}
 
 /* Structuur kolommen */
 
@@ -229,13 +277,13 @@ header {
 }
 
 .nav-link {
-    background-color: var(--bg-color-2) !important;
+    background-color: var(--color-2) !important;
     color: white !important;
     font-size: 14px !important;
 }
 
 .active {
-    background-color: var(--bg-color-1) !important;
+    background-color: var(--color-1) !important;
 }
 
 .navcontainer {
