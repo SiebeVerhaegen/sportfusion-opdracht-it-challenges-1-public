@@ -14,11 +14,31 @@ body {
     margin: 0;
 }
 
+h1 {
+    margin-bottom: 15px !important;
+    font-family: var(--font-family);
+}
+
+h2 {
+    font-family: var(--font-family);
+    margin-bottom: 15px !important;
+}
+
+.h2-black {
+    color: black !important;
+}
+
+.bi {
+    vertical-align: -.125em;
+    width: 1em;
+    height: 1em;
+  }
+
 main {
     margin: 0 auto;
     padding: 15px;
     width: 100%;
-    max-width: 1200px;
+    max-width: 1800px;
     background-color: #FFF;
 }
 
@@ -107,7 +127,6 @@ a:hover {
     background-position: center;
     border: 3px solid #FFD324;
     padding: 10px;
-    margin: 5px;
     display: block;
 }
 
@@ -189,6 +208,13 @@ a:hover {
 }
 
 /* Knoppen */
+.btn-stretch {
+    font-size: 30px !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+}
+
 .btn-primary {
     --bs-btn-bg: var(--color-2) !important;
     color: white !important;
@@ -200,6 +226,22 @@ a:hover {
 }
 
 .btn-primary:hover {
+    text-decoration: none !important;
+}
+
+.btn-outline-info {
+    color: var(--color-3) !important;
+    --bs-btn-border-color: var(--color-3) !important;
+    --bs-btn-hover-bg: var(--color-3) !important;
+    --bs-btn-hover-border-color: var(--color-3) !important;
+    --bs-btn-active-bg: var(--color-3) !important;
+    --bs-btn-active-border-color: var(--color-3) !important;
+    padding: 5px !important;
+    margin-top: 5px !important;
+}
+
+.btn-outline-info:hover {
+    color: white !important;
     text-decoration: none !important;
 }
 
@@ -231,6 +273,10 @@ a:hover {
     padding: 50px;
 }
 
+.row {
+    margin: 0px !important;
+}
+
 .card-image {
     border-top-right-radius: 4px;
     border-top-left-radius: 4px;
@@ -248,14 +294,34 @@ a:hover {
     padding: 10px;
 }
 
-footer {
-    padding: 20px;
-    background-color: #07394F;
-    color: #FFFFFF;
-    text-align: center;
-    font-size: 12px;
-    font-weight: bold;
-    font-family: Verdana, Arial, Helvetica, sans-serif;
+.footer {
+    display: flex;
+    background: var(--color-2) !important;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-wrapper {
+    width: 500px;
+}
+
+.contactgegevens {
+    float: left;
+}
+
+.copyright {
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.telefoonnummer {
+    margin-bottom: 10px;
+}
+
+.container-vakantieperiodes {
+    margin-top: 10px;
 }
 
 header {
@@ -276,13 +342,70 @@ header {
     margin-right: 10px;
 }
 
+.wrapper {
+    padding: 20px;
+    height: 100%;
+    border-radius: 5px;
+}
+
+.wrapper-1 {
+    background-color: var(--color-3);
+}
+
+.wrapper-2 {
+    background-color: var(--color-1);
+}
+
+.col-md {
+    padding: 5px !important;
+}
+
+.col-md {
+    color: white;
+}
+
+.col-sportclub {
+    color: black;
+}
+
+.vakantie-wrapper {
+    background-color: #006699;
+    color: white;
+    text-align: center;
+    height: 30px;
+    line-height: 30px;
+}
+
+.week-wrapper {
+    text-align: center;
+    background-color: #99CC33;
+    height: 30px;
+    line-height: 30px;
+}
+
+.sportclub-inner {
+    box-sizing: border-box;
+    border-color: gray;
+    border-style: solid;
+    border-width: 1px;
+    border-top: none;
+    padding: 10px;
+    height: 180px;
+}
+
+/* Navigatie balk */
 .nav-link {
     background-color: var(--color-2) !important;
     color: white !important;
     font-size: 14px !important;
 }
 
-.active {
+.nav-link:hover {
+    text-decoration: none;
+    background-color: var(--color-1) !important;
+}
+
+.nav-link.active {
     background-color: var(--color-1) !important;
 }
 
@@ -329,6 +452,40 @@ header {
     text-decoration: none;
 }
 
+/* Carousellen */
+.carousel-item > img {
+    margin: 0px !important;
+}
+
+.carousel {
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+/* accordions */
+.accordion {
+    --bs-accordion-btn-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='white'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e") !important;
+    --bs-accordion-btn-active-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='white'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e") !important;
+    --bs-accordion-btn-color: white !important;
+    margin-bottom: 10px;
+}
+
+.accordion-button:hover {
+    background-color: var(--color-1) !important;
+}
+
+.accordion-button:focus, .accordion-button:active {
+    box-shadow: none !important;
+}
+
+.accordion-button {
+    background-color: var(--color-2) !important;
+    color: white !important;
+}
+
+.accordion-header {
+    margin: 0px !important;
+}
 
 /* Success, notice and error boxes
 -------------------------------------------------------------- */
@@ -401,6 +558,8 @@ header {
     font-size: 11px;
     font-weight: normal;
     text-decoration: none;
+    height: 20px;
+    line-height: 20px;
 }
 
 
