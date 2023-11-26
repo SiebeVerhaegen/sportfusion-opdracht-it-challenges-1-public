@@ -1,3 +1,5 @@
+<!-- Website url: http://siebe-verhaegen-portfolio.be/itc/sportfusion/ -->
+
 <!DOCTYPE html
     PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
@@ -6,7 +8,6 @@
     <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
 
     <link rel="stylesheet" type="text/css" href="sf.css" />
-    <link rel="stylesheet" type="text/css" href="form.css" />
 
     <title>SportFusion Camp :: contact</title>
     <link rel="stylesheet" href="css/bootstrap.min.css" />
@@ -15,7 +16,7 @@
 
 <body>
     <header>
-        <nav class="navbar navbar-expand-lg bg-body-tertiary nav-fill">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
             <div class="container-fluid">
                 <a href="index.html" class="navbar-brand"><img src="images/logo-sportfusion-camp.png" alt="Logo SportFusion Camp"
                     height="25">
@@ -23,7 +24,7 @@
               <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
               </button>
-              <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+              <div class="collapse navbar-collapse" class="form-control" id="navbarNavAltMarkup">
                 <div class="navbar-nav">
                     <a href="overzicht-zwemlessen.html" class="nav-link ms-sm-1 me-sm-1">Zwemlessen</a>
                     <a href="overzicht-sportkampen.html" class="nav-link ms-sm-1 me-sm-1">Sportkampen</a>
@@ -32,73 +33,88 @@
                 </div>
               </div>
             </div>
-          </nav>
-        </header>
+        </nav>
+    </header>
 
     <main>
-        <div class="container">
-            <div class="column">
-                <h1 class="title">Inschrijven</h1>
-
-                <h2>Inschrijvingsformulier</h2>
-                <form action="verwerk_inschrijving.php" method="post">
-                    <h3>Soort Kamp</h3>
-                    <label for="kamp_keuze">Selecteer het kamp:</label>
-                    <select id="kamp_keuze" name="kamp_keuze" required>
-                        <option value="zwemlessen">Zwemlessen</option>
-                        <option value="voetbalkamp">Voetbalkamp</option>
-                        <option value="sportkamp">Sportkamp</option>
-                    </select>
-                    <br>
-                    <label for="naam_kamp">Naam kamp:</label>
-                    <input type="text" id="naam_kamp" name="naam_kamp" required><br>
-
-
-                    <h3>Gegevens Deelnemer</h3>
-                    <label for="naam_deelnemer">Naam deelnemer:</label>
-                    <input type="text" id="naam_deelnemer" name="naam_deelnemer" required><br>
-
-                    <label for="geboortedatum">Geboortedatum:</label>
-                    <input type="date" id="geboortedatum" name="geboortedatum" required><br>
-
-                    <label for="medische_geschiedenis">Medische geschiedenis (indien van toepassing):</label>
-                    <textarea id="medische_geschiedenis" name="medische_geschiedenis"></textarea><br>
-
-                    <h3>Gegevens Ouders/Verzorgers</h3>
-                    <label for="naam_ouder">Naam ouder/verzorger:</label>
-                    <input type="text" id="naam_ouder" name="naam_ouder" required><br>
-
-                    <label for="email_ouder">E-mail ouder/verzorger:</label>
-                    <input type="email" id="email_ouder" name="email_ouder" required><br>
-
-                    <label for="telefoon_ouder">Telefoon ouder/verzorger:</label>
-                    <input type="tel" id="telefoon_ouder" name="telefoon_ouder" required><br>
-
-                    <input type="submit" value="Inschrijven">
-                </form>
-            </div>
-
-            <div class="column">
-                <img src="images/jeremiah-lawrence-I-GLN4EB3GU-unsplash.jpg" alt="Prinses" height="200">
-                <img src="images/jeremiah-lawrence-QBN_X4H0x9U-unsplash.jpg" alt="Zwemmen" height="200">
-                <img src="images/adria-crehuet-cano-LIhB1_mAGhY-unsplash.jpg" alt="Voetbal" height="200">
+        <h1 class="title">Inschrijven</h1>
+        <div class="container-fluid">
+            <form action="verwerk_inschrijving.php" method="post">
+            <div class="row">
+                <div class="col-md col-md-6">
+                    <div class="wrapper-auto wrapper-2 mb">
+                            <h3>Soort Kamp</h3>
+                            <label for="naam_kamp">Kamp:</label>
+                            <select id="kamp_naam" name="kamp_naam" class="form-select" aria-label="Default select example" required>
+                                <option selected></option>
+                                <option value="aquaticAchievers">Aquatic Achievers</option>
+                                <option value="splashNLearn">Splash 'n' Learn</option>
+                                <option value="diveMaster">DiveMaster</option>
+                                <option value="swimWave">SwimWave</option>
+                                <option value="waterWereld">WaterWereld</option>
+                                <option value="sportAdventure">SportAdventure</option>
+                                <option value="powerPlaySports">PowerPlay Sports</option>
+                                <option value="sneeuwkamp">Sneeuwkamp</option>
+                                <option value="sportsUniverseKamp">SportsUniverse Kamp</option>
+                                <option value="aquaSportCamp">AquaSport Camp</option>
+                                <option value="halloweenkamp">Halloweenkamp</option>
+                                <option value="multiSportkamp">MultiSportkamp</option>
+                                <option value="fundamenteleVaardighedenEnPlezier">Fundamentele Vaardigheden en Plezier</option>
+                                <option value="technischeOntwikkelingEnTeamspel">Technische Ontwikkeling en Teamspel</option>
+                                <option value="eliteTrainingEnCompetitievoorbereiding">Elite Training en Competitievoorbereiding</option>
+                            </select>
+                    </div>
+                    <div class="wrapper-auto wrapper-2">
+                        <h3>Gegevens Ouders/Verzorgers</h3>
+                        <label for="naam_ouder">Naam ouder/verzorger:</label><br>
+                        <input type="text" class="form-control" id="naam_ouder" name="naam_ouder" required><br>
+                    
+                        <label for="email_ouder">E-mail ouder/verzorger:</label><br>
+                        <input type="email" class="form-control" id="email_ouder" name="email_ouder" required><br>
+                    
+                        <label for="telefoon_ouder">Telefoon ouder/verzorger:</label><br>
+                        <input type="tel" class="form-control" id="telefoon_ouder" name="telefoon_ouder" required><br>
+                        <button type="submit" class="btn btn-secundary mb-3">Inschrijven</button>
+                    </div>
+                </div>
+                <div class="col-md col-md-6 order-first order-md-last">
+                    <div class="wrapper wrapper-2">
+                        <h3>Gegevens Deelnemer</h3>
+                        <label for="naam_deelnemer">Naam deelnemer:</label><br>
+                        <input type="text" class="form-control" id="naam_deelnemer" name="naam_deelnemer" required><br>
+                    
+                        <label for="geboortedatum">Geboortedatum:</label><br>
+                        <input type="date" class="form-control" id="geboortedatum" name="geboortedatum" required><br>
+                    
+                        <label for="medische_geschiedenis">Medische geschiedenis (indien van toepassing):</label><br>
+                        <textarea id="medische_geschiedenis"class="form-control" name="medische_geschiedenis"></textarea><br>
+                    </div>
+                </div>
             </div>
         </div>
-
-        <h2>Contactgegevens</h2>
-        <p>Heeft u vragen of opmerkingen? Neem gerust contact met ons op:</p>
-        <p>Telefoon: (123) 456-7890</p>
-        <p>E-mail: info@SportFusionCamp.com</p>
-
-        <h2>Inschrijven</h2>
-        <p>U kunt uw kind inschrijven voor onze sportkampen door het inschrijvingsformulier in te vullen op onze
-            <a href="contact.html">contactpagina</a>.
-        </p>
     </main>
 
-    <footer>
-        <p>&copy; SportFusion Camp</p>
-    </footer>
+    <footer id="sticky-footer" class="flex-shrink-0 py-4 text-white-50 footer">
+        <div class="footer-wrapper">
+            <div class="contactgegevens">
+                <div class="telefoonnummer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone-fill" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z"></path>
+                      </svg>
+                    (123) 456-7890
+                </div>
+                <div class="email-adres">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope-fill" viewBox="0 0 16 16">
+                        <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555ZM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757Zm3.436-.586L16 11.801V4.697l-5.803 3.546Z"></path>
+                      </svg>
+                    <a href="mailto:info@SportFusionCamp.com">info@SportFusionCamp.com</a>
+                </div>
+            </div>
+            <div class="text-end copyright">
+               &copy; SportFusion Camp
+            </div>
+        </div>
+      </footer>
 
 </body>
 
